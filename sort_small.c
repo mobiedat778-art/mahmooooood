@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:54:59 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/11/29 17:37:47 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/11/30 13:38:33 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	sort_three(t_stack *stack)
 		sa(stack);
 }
 
-void	rotate_to_min(t_stack *Astack, t_node *smallest, int min_index,
+static void	rotate_to_min(t_stack *Astack, t_node *smallest, int min_index,
 		int size)
 {
 	if (min_index > size / 2)

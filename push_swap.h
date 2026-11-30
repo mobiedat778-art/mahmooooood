@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 09:12:29 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/11/22 16:15:07 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/11/30 13:39:26 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ typedef struct s_stack
 	t_node			*first;
 	t_node			*last;
 }					t_stack;
-//operationsssssss
+// operationsssssss
 void				sa(t_stack *stack_a);
 void				sb(t_stack *stack_b);
 void				ss(t_stack *stack_a, t_stack *stack_b);
@@ -45,5 +45,9 @@ void				init_stack(t_stack *stack);
 t_node				*create_node(int data);
 void				add_node(t_stack *stack, t_node *node);
 void				free_stack(t_stack *stack);
+// sort smallllllllllll
+void				sort_three(t_stack *stack);
+void				push_min(t_stack *Astack, t_stack *Bstack);
+void				sort_five(t_stack *Astack, t_stack *Bstack);
 
 #endif
