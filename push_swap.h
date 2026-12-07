@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 09:12:29 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/11/30 13:39:26 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:26:00 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,9 +45,10 @@ void				init_stack(t_stack *stack);
 t_node				*create_node(int data);
 void				add_node(t_stack *stack, t_node *node);
 void				free_stack(t_stack *stack);
-// sort smallllllllllll
+// sortingggggggggg
 void				sort_three(t_stack *stack);
 void				push_min(t_stack *Astack, t_stack *Bstack);
 void				sort_five(t_stack *Astack, t_stack *Bstack);
+void				simple_sort(t_stack *Astack, t_stack *Bstack);
 
 #endif
