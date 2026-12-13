@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 15:15:57 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/12/07 17:46:25 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/09 16:11:54 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,4 +48,21 @@ void	push_min(t_stack *Astack, t_stack *Bstack)
 	size = index;
 	rotate_to_min(Astack, smallest, min_index, size);
 	pb(Astack, Bstack);
+}
+
+int	stack_size(t_stack *stack)
+{
+	t_node	*ptr;
+	int		length;
+
+	if (!stack->first)
+		return (0);
+	ptr = stack->first;
+	length = 1;
+	while (ptr->next != stack->first)
+	{
+		length++;
+		ptr = ptr->next;
+	}
+	return (length);
 }

@@ -6,19 +6,21 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 09:12:29 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/12/07 17:26:00 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/12 23:49:06 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-# include "stdlib.h"
-# include "unistd.h"
+# include <stdbool.h>
+# include <stdlib.h>
+# include <unistd.h>
 
 typedef struct s_node
 {
 	int				data;
+	int				rank;
 	struct s_node	*next;
 	struct s_node	*prev;
 }					t_node;
@@ -50,5 +52,16 @@ void				sort_three(t_stack *stack);
 void				push_min(t_stack *Astack, t_stack *Bstack);
 void				sort_five(t_stack *Astack, t_stack *Bstack);
 void				simple_sort(t_stack *Astack, t_stack *Bstack);
+int					stack_size(t_stack *stack);
+void				assign_ranks(t_stack *stack);
+int					find_closest(t_stack *Astack, int start, int end);
+void				push_closest(t_stack *Astack, t_stack *Bstack, int index);
+void				organize_stack_b(t_stack *Bstack, int start, int end);
+void				push_max(t_stack *Bstack, t_stack *Astack);
+void				medium_sort(t_stack *Astack, t_stack *Bstack);
+// disorderrrrr and adaptiveeeee
+double				compute_disorder(t_stack *Astack);
+void				adaptive_sort(t_stack *Astack, t_stack *Bstack,
+						double disorder);
 
 #endif

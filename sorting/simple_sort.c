@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 15:37:31 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/12/07 17:46:05 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/09 16:15:02 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,12 @@
 
 void	simple_sort(t_stack *Astack, t_stack *Bstack)
 {
-	t_node	*ptr;
-	int		length;
-	int		bsize;
+	int	length;
+	int	bsize;
 
 	if (!Astack->first)
 		return ;
-	ptr = Astack->first;
-	length = 1;
-	while (ptr->next != Astack->first)
-	{
-		length++;
-		ptr = ptr->next;
-	}
+	length = stack_size(Astack);
 	bsize = length;
 	while (length > 0)
 	{
