@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 09:12:29 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/12/12 23:49:06 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/16 22:10:24 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,37 @@ typedef struct s_stack
 {
 	t_node			*first;
 	t_node			*last;
+	int				*count_op;
 }					t_stack;
+typedef enum e_operations
+{
+	SA,
+	SB,
+	SS,
+	RA,
+	RB,
+	RR,
+	RRA,
+	RRB,
+	RRR,
+	PA,
+	PB,
+}					t_operations;
+
+typedef enum e_strategy
+{
+	SIMPLE,
+	MEDIUM,
+	COMPLEX,
+	ADAPTIVE,
+}					t_strategy;
+// benchhhhmarkkkkkk
+void				bench_mark(double disorder, t_strategy strategy,
+						int *count_op);
+// utilllllllllllllll
+void				ft_putnbr_fd(int n, int fd);
+size_t				ft_strlen(const char *str);
+void				ft_bzero(void *arr, size_t size);
 // operationsssssss
 void				sa(t_stack *stack_a);
 void				sb(t_stack *stack_b);
@@ -63,5 +93,4 @@ void				medium_sort(t_stack *Astack, t_stack *Bstack);
 double				compute_disorder(t_stack *Astack);
 void				adaptive_sort(t_stack *Astack, t_stack *Bstack,
 						double disorder);
-
 #endif

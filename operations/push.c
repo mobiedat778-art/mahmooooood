@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:08:19 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/11/02 16:24:34 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/16 21:01:44 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,6 +62,7 @@ void	pa(t_stack *b_src, t_stack *a_dst)
 		return ;
 	push(b_src, a_dst);
 	write(1, "pa\n", 3);
+	a_dst->count_op[PA]++;
 }
 
 void	pb(t_stack *a_src, t_stack *b_dst)
@@ -70,4 +71,5 @@ void	pb(t_stack *a_src, t_stack *b_dst)
 		return ;
 	push(a_src, b_dst);
 	write(1, "pb\n", 3);
+	b_dst->count_op[PB]++;
 }

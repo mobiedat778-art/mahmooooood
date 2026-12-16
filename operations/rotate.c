@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 14:11:23 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/11/02 16:22:58 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/16 21:12:05 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ void	ra(t_stack *stack_a)
 		return ;
 	rotate(stack_a);
 	write(1, "ra\n", 3);
+	stack_a->count_op[RA]++;
 }
 
 void	rb(t_stack *stack_b)
@@ -36,6 +37,7 @@ void	rb(t_stack *stack_b)
 		return ;
 	rotate(stack_b);
 	write(1, "rb\n", 3);
+	stack_b->count_op[RB]++;
 }
 
 static void	helper_rr(t_stack *stack_a, t_stack *stack_b, bool *a, bool *b)
@@ -71,4 +73,8 @@ void	rr(t_stack *stack_a, t_stack *stack_b)
 	else
 		return ;
 	write(1, "rr\n", 3);
+	if (stack_a)
+		stack_a->count_op[RR]++;
+	else
+		stack_b->count_op[RR]++;
 }
