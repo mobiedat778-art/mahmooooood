@@ -6,7 +6,7 @@
 /*   By: mobaidat <mobaidat@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 09:12:29 by mobaidat          #+#    #+#             */
-/*   Updated: 2026/12/16 22:10:24 by mobaidat         ###   ########.fr       */
+/*   Updated: 2026/12/23 15:47:04 by mobaidat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 # include <stdlib.h>
 # include <unistd.h>
 
+// mahmoooooooooooooooooooooooood
 typedef struct s_node
 {
 	int				data;
@@ -60,6 +61,7 @@ void				bench_mark(double disorder, t_strategy strategy,
 void				ft_putnbr_fd(int n, int fd);
 size_t				ft_strlen(const char *str);
 void				ft_bzero(void *arr, size_t size);
+int					ft_strcmp(const char *str1, const char *str2);
 // operationsssssss
 void				sa(t_stack *stack_a);
 void				sb(t_stack *stack_b);
@@ -93,4 +95,23 @@ void				medium_sort(t_stack *Astack, t_stack *Bstack);
 double				compute_disorder(t_stack *Astack);
 void				adaptive_sort(t_stack *Astack, t_stack *Bstack,
 						double disorder);
+// abooooooooooooooooooooooooooooooood
+char				**ft_split(char *str);
+void				free_result(char **result);
+int					check(char **array);
+int					check_overflow(char **array);
+int					check_duplicate(char **result, int *array_int, int count,
+						t_stack *stack_a);
+int					ft_atoi(char *nptr);
+int					max_rank(t_stack *stack_a);
+int					max_bits(t_stack *stack_a);
+void				fill_ranks(t_stack *stack_a);
+void				fill_in_stack(t_stack *stack_a, int *array_int, int count);
+int					get_rank(t_stack *stack_a, int data);
+void				complex_sort(t_stack *stack_a, t_stack *stack_b);
+t_strategy			get_strategy(char **argv, int *start, int *error);
+int					has_bench(int argc, char **argv);
+void				push_swap(t_stack *stack_a, t_stack *stack_b,
+						t_strategy strategy, double disorder);
+int					write_error(void);
 #endif
